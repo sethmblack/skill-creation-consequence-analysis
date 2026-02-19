@@ -3,8 +3,9 @@ name: creation-consequence-analysis
 description: Analyze any act of creation through Mary Shelley's framework to surface unexamined responsibilities, overlooked consequences, and the obligations that creation entails.
 license: MIT
 metadata:
-  version: 1.0.1
+  version: 1.0.3706
   author: sethmblack
+repository: https://github.com/sethmblack/paks-skills
 keywords:
 - creation-consequence-analysis
 - transformation
